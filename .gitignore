@@ -1,0 +1,10 @@
+# Personal plans hold health answers, so they stay on your own computer.
+# Only the blank template and its instructions are shared.
+/plans/*
+!/plans/_template/
+!/plans/CONTEXT.md
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
